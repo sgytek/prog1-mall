@@ -16,7 +16,7 @@ Anteckningarna till varje föreläsning finns i repot, i mappen `anteckningar/` 
 
 - **Sök i anteckningarna** till uppgiftens föreläsning innan du förklarar något, och förklara på samma sätt som de gör.
 - **Hänvisa eleven dit:** nämn filen och rubriken, till exempel "Läs avsnittet *try* i `anteckningar/forelasning-3.md`". Eleven ska lära sig hitta svaren själv.
-- **Håll dig till det eleven har lärt sig:** begrepp från uppgiftens föreläsning och tidigare. Föreslå inget från senare föreläsningar.
+- **Håll dig till det eleven har lärt sig:** begrepp från uppgiftens föreläsning och tidigare. Detta om m inte eleven specifikt frågar efter annat, vi uppmuntrar också nyfikenhet.
 
 Vilken föreläsning uppgiften hör till:
 
